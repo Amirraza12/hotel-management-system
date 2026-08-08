@@ -1,64 +1,441 @@
-<<<<<<< HEAD
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# 🏨 Hotel Management System
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+A complete web-based **Hotel Management System** developed using Laravel and MySQL to manage hotel operations including customers, rooms, room types, bookings, check-in, check-out, billing, payments, and reports.
 
-## About Laravel
+The system provides an organized and user-friendly interface for managing day-to-day hotel operations from a centralized application.
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+---
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+## 📌 Project Overview
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+The Hotel Management System is designed to simplify hotel management by providing a complete workflow from customer registration and room management to booking, check-in, check-out, invoicing, and payment processing.
 
-## Learning Laravel
+The application helps hotel staff manage rooms and customers efficiently while maintaining booking and payment records.
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework. You can also check out [Laravel Learn](https://laravel.com/learn), where you will be guided through building a modern Laravel application.
+---
 
-If you don't feel like reading, [Laracasts](https://laracasts.com) can help. Laracasts contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+## ✨ Features
 
-## Laravel Sponsors
+### 👤 Customer Management
+- Add new customers
+- Update customer information
+- Delete customers
+- View customer records
+- AJAX-based data loading and operations
 
-We would like to extend our thanks to the following sponsors for funding Laravel development. If you are interested in becoming a sponsor, please visit the [Laravel Partners program](https://partners.laravel.com).
+### 🛏️ Room Type Management
+- Add room types
+- Edit room types
+- Delete room types
+- Manage room type information
+- Manage room pricing
 
-### Premium Partners
+### 🏨 Room Management
+- Add and manage hotel rooms
+- Assign room types
+- Manage room numbers
+- Manage room status
+- Upload room images
+- Display available rooms
+- Room availability management
 
-- **[Vehikl](https://vehikl.com)**
-- **[Tighten Co.](https://tighten.co)**
-- **[Kirschbaum Development Group](https://kirschbaumdevelopment.com)**
-- **[64 Robots](https://64robots.com)**
-- **[Curotec](https://www.curotec.com/services/technologies/laravel)**
-- **[DevSquad](https://devsquad.com/hire-laravel-developers)**
-- **[Redberry](https://redberry.international/laravel-development)**
-- **[Active Logic](https://activelogic.com)**
+### 📅 Booking Management
+- Create new bookings
+- Select customer
+- Select available room
+- Set check-in date
+- Set check-out date
+- Calculate booking amount
+- Manage booking status
+- Prevent unavailable rooms from being selected
 
-## Contributing
+### 🟢 Check-In Management
+- View booking/customer information
+- Process customer check-in
+- Record actual check-in time
+- Update booking status
+- Update room availability/status
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+### 🔴 Check-Out Management
+- Process customer check-out
+- Record actual check-out time
+- Update booking status
+- Update room status
+- Complete the guest stay process
 
-## Code of Conduct
+### 🧾 Invoice & Billing
+- Generate invoices
+- Display booking and customer details
+- Calculate total amounts
+- Print invoices
+- Maintain billing information
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
+### 💳 Payment Management
+- Record customer payments
+- Manage payment information
+- Payment reports
+- Stripe card payment integration
+- Stripe Checkout session handling
 
-## Security Vulnerabilities
+### 📊 Reports
+- Booking reports
+- Payment reports
+- View and filter hotel records
 
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
+### 🔐 Authentication
+- User authentication
+- Login
+- Registration
+- Password reset
+- Email verification
+- Password confirmation
+- Profile management
 
-## License
+---
 
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
-=======
-# hotel-management-system
+## 🛠️ Technologies Used
+
+### Backend
+- PHP
+- Laravel
+
+### Frontend
+- HTML5
+- CSS3
+- Bootstrap
+- JavaScript
+- jQuery
+- AJAX
+- Blade Templates
+
+### Database
+- MySQL
+
+### Payment Gateway
+- Stripe
+
+### Development Tools
+- Git
+- GitHub
+- Composer
+- NPM
+- Vite
+- VS Code
+
+---
+
+## 🏗️ Application Modules
+
+```text
 Hotel Management System
->>>>>>> 52399dae6f621381005e3781e055d282f60e44a4
+│
+├── Dashboard
+│
+├── Customer Management
+│
+├── Room Type Management
+│
+├── Room Management
+│
+├── Booking Management
+│
+├── Check-In
+│
+├── Check-Out
+│
+├── Billing
+│   ├── Invoice
+│   ├── Payment
+│   └── Print Invoice
+│
+├── Reports
+│   ├── Booking Report
+│   └── Payment Report
+│
+└── Authentication
+    ├── Login
+    ├── Register
+    ├── Password Reset
+    └── Profile
+
+
+
+Basic Work Flow of Booking🗄️ Database
+
+The application uses MySQL as its database.
+
+Main entities include:
+
+Customers
+Room Types
+Rooms
+Bookings
+Payments
+Users
+
+Database relationships are used to connect customers, rooms, room types, bookings, and payment records.
+Customer
+   ↓
+Room Selection
+   ↓
+Booking
+   ↓
+Check-In
+   ↓
+Guest Stay
+   ↓
+Check-Out
+   ↓
+Invoice
+   ↓
+Payment
+   ↓
+Booking Completed
+
+
+⚙️ Installation
+
+Follow the steps below to run the project locally.
+
+1. Clone the Repository
+git clone https://github.com/Amirraza12/hotel-management-system.git
+
+Move into the project directory:
+
+cd hotel-management-system
+
+2. Install PHP Dependencies
+composer install
+3. Install Frontend Dependencies
+npm install
+
+
+4. Create Environment File
+
+Copy the example environment file:
+
+cp .env.example .env
+
+For Windows:
+
+copy .env.example .env
+5. Generate Application Key
+php artisan key:generate
+
+🗄️ Database Configuration
+
+Create a MySQL database.
+
+Example:
+
+hotel_management
+
+Open the .env file and configure your database:
+
+DB_CONNECTION=mysql
+DB_HOST=127.0.0.1
+DB_PORT=3306
+DB_DATABASE=hotel_management
+DB_USERNAME=root
+DB_PASSWORD=
+
+
+
+🔨 Run Database Migrations
+
+After configuring the database:
+
+php artisan migrate
+
+If seeders are available:
+
+php artisan db:seed
+
+Or:
+
+php artisan migrate --seed
+
+🖼️ Storage Configuration
+
+The application uses Laravel storage for uploaded room images.
+
+Create the storage symbolic link:
+
+php artisan storage:link
+
+This connects:
+
+storage/app/public
+
+with:
+
+public/storage
+
+
+
+▶️ Run the Application
+
+Start the Laravel development server:
+
+php artisan serve
+
+The application will normally be available at:
+
+http://127.0.0.1:8000
+
+▶️ Run the Application
+
+Start the Laravel development server:
+
+php artisan serve
+
+The application will normally be available at:
+
+http://127.0.0.1:8000
+
+💳 Stripe Configuration
+
+Stripe is used for card payment processing.
+
+Add your Stripe credentials to the .env file:
+
+STRIPE_KEY=your_stripe_publishable_key
+STRIPE_SECRET=your_stripe_secret_key
+
+Never upload your real Stripe secret key to GitHub.
+
+Use Stripe test credentials while developing and testing the application.
+
+🔒 Environment & Security
+
+Sensitive configuration should remain inside the .env file.
+
+The following should not be uploaded to GitHub:
+
+.env
+/vendor
+/node_modules
+
+The repository should use .env.example to show the required environment variables without exposing private credentials.
+
+📁 Project Structure
+hotel-management-system/
+│
+├── app/
+│   ├── Http/
+│   │   └── Controllers/
+│   └── ...
+│
+├── bootstrap/
+├── config/
+├── database/
+│   ├── migrations/
+│   └── seeders/
+│
+├── public/
+│   ├── assets/
+│   └── storage/
+│
+├── resources/
+│   └── views/
+│
+├── routes/
+│   ├── web.php
+│   ├── auth.php
+│   └── console.php
+│
+├── storage/
+├── tests/
+├── .env.example
+├── artisan
+├── composer.json
+├── package.json
+└── README.md
+
+📸 Screenshots
+
+Screenshots of the application can be added here.
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/e7aed04c-2d24-4e0a-9380-21946350bbbc" />
+Customer Management
+<img width="1890" height="1079" alt="image" src="https://github.com/user-attachments/assets/380cf520-2e4f-46c9-bc18-09499f3a3635" />
+Room Management
+<img width="1896" height="866" alt="image" src="https://github.com/user-attachments/assets/206ec371-b0ab-424b-b33a-9d423153319b" />
+Booking Management
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/61c7b6a7-f40d-4963-85bc-44fcdc17762c" />
+Check In/ Check-out screenshot is here
+<img width="1903" height="886" alt="image" src="https://github.com/user-attachments/assets/33167213-bfea-4bed-9c5c-f63288983686" />
+<img width="1919" height="1079" alt="image" src="https://github.com/user-attachments/assets/d185a001-43e0-487b-bb88-6da27fa7f735" />
+
+Invoice & Payment
+<img width="1903" height="884" alt="image" src="https://github.com/user-attachments/assets/ceefd540-2a28-4693-a7b6-b033c4f088be" />
+<img width="1919" height="894" alt="image" src="https://github.com/user-attachments/assets/69db82e8-c81e-4fdc-a8ee-4c6029ba7cb0" />
+
+🧪 Testing
+
+Laravel's testing framework can be used to run the automated tests.
+
+Run:
+
+php artisan test
+
+🚀 Future Improvements
+
+Possible future improvements include:
+
+Online room reservation
+Email booking confirmations
+SMS notifications
+Advanced revenue reports
+Role-based permissions
+Multiple hotel/branch support
+Customer booking history
+Dashboard analytics
+PDF invoice generation
+REST API integration
+Mobile-friendly improvements
+
+
+🎯 Project Goals
+
+The main goals of this project are:
+
+Simplify hotel operations
+Centralize customer and room information
+Manage bookings efficiently
+Track check-in and check-out
+Manage invoices and payments
+Provide useful hotel reports
+Reduce manual record keeping
+Provide a scalable Laravel-based architecture
+
+
+
+👨‍💻 Developer
+
+Amir Raza
+
+PHP / Laravel Developer
+
+Technologies:
+
+PHP
+Laravel
+MySQL
+HTML
+CSS
+Bootstrap
+JavaScript
+jQuery
+AJAX
+Git
+GitHub
+Stripe
+
+
+📄 License
+This project is developed for learning, portfolio, and demonstration purposes.
+⭐ Support
+If you find this project useful, consider giving the repository a ⭐ on GitHub.
+
+
+
